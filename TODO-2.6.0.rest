@@ -1,0 +1,11 @@
+TODO (2.6.0 stable)
+======================
+
+(from 2011/10/23)
+
+* Autoload
+* i18n command fixes
+* DB/PDO
+* Cachemanager/Apc
+* Logwrite/Debugtoolbar
+* Plugin usability improvement
