@@ -7,5 +7,5 @@ TODO (2.6.0 stable)
 * i18n command fixes
 * DB/PDO
 * Cachemanager/Apc
-* Logwrite/Debugtoolbar
+* Logwriter/Debugtoolbar
 * Plugin usability improvement
