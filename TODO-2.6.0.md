@@ -12,7 +12,6 @@ TODO (2.6.0 stable)
 * Plugin usability improvement
 * Test coverage improvement
 
-* Build optional packages:
-
-  * ~~Smarty 3~~
-  * ~~simpletest 1.1~~
+* [DONE] ~~Build optional packages:~~
+  * [DONE] ~~Smarty 3~~ 
+  * [DONE] ~~simpletest 1.1~~
