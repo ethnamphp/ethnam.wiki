@@ -4,7 +4,7 @@ TODO (2.6.0 stable)
 (from 2011/10/23)
 
 * Documentation
-* Autoload
+* ~~Autoload~~ (Ethnaのソースコード・アプリケーションの形式がAutoloadするのに適していないから今回は断念)
 * i18n command fixes
 * DB/PDO
 * Cachemanager/Apc
