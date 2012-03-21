@@ -25,6 +25,7 @@ Ethna_DB_ADOdb::connectの仕様と実装の変遷について整理します。
 https://github.com/ethna/ethna/pull/12/files
 
 これにより、問題点１のコメントと実装の不一致が解消された。
+
 一方、問題点２は残ったまま。
 
 ### ryuzo98さんによる改修
@@ -36,4 +37,5 @@ https://github.com/ethna/ethna/pull/38/files
 
 逆に、今度はconnectのコメント(true or false)と実装(true or Ethna_Error )が一致しなくなった。
 
+残された課題は、connectのコメントを直すこと。
 
