@@ -5,7 +5,7 @@ Ethna_DB_ADOdb::connectの仕様と実装の変遷について整理します。
 
 ### 問題点１：コメントと実装の不一致
 
-もともと(←あとでバージョン調べる）、次のようになっていた。
+もともと(Ethna2.5.0）次のようになっていた。
 
 * Ethna_DB::connectのコメント @return mixed   0:正常終了 Ethna_Error:エラー
 * Ethna_DB_ADOdb::connectのコメント： @return mixed   0:正常終了 Ethna_Error:エラー
