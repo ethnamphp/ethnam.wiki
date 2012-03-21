@@ -33,6 +33,7 @@ https://github.com/ethna/ethna/pull/38/files
 このコミットによって、connectの実装が変わった。true or Ethna_Errorを返すようになった。
 
 よって、問題点２が解消された。
+
 逆に、今度はconnectのコメント(true or false)と実装(true or Ethna_Error )が一致しなくなった。
 
 
