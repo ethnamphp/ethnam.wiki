@@ -12,7 +12,7 @@ Ethna_DB_ADOdb::connectの仕様と実装の変遷について整理します。
 * Ethna_DB_ADOdb::connectの実装：接続に成功すればtrue, 失敗すればfalseを返す
 
 ### 問題点２　接続失敗しても、成功扱いになっていた。
-:Ethna_Backend::getDB()の実装が下記のようになっていた。
+Ethna_Backend::getDB()の実装が下記のようになっていた。
 
        $r = $this->db_list[$db_varname]->connect();
         if (Ethna::isError($r)) {
@@ -23,6 +23,7 @@ Ethna_DB_ADOdb::connectの仕様と実装の変遷について整理します。
 よって、常に成功扱いになっていた。
 
 ### DQNEOによるコメント修正
+
 https://github.com/ethna/ethna/pull/12/files
 
 中途半端にEthna_DB_ADOdb::connectのコメントだけ直した。
@@ -31,15 +32,28 @@ https://github.com/ethna/ethna/pull/12/files
 問題点２は残ったままなのと、Ethna_DBとEthna_DB_ADOdbのコメントが一致しないという新たな問題が発生した。
 
 ### ryuzo98さんによる改修
+
 https://github.com/ethna/ethna/pull/38/files
 
 このコミットによって、connectの実装が変わった。true or Ethna_Errorを返すようになった。
 
 よって、問題点２が解消された。
 
-逆に、Ethna_DB::connectのコメント(0 or Ethna_Error)とEthna_DB_ADOdb::connectのコメント(true or false)と実装(true or Ethna_Error )が全部バラバラになった。
+逆に、
+
+* Ethna_DB::connectのコメント(0 or Ethna_Error)
+* Ethna_DB_ADOdb::connectのコメント(true or false)
+* Ethna_DB_ADOdb::connectの実装(true or Ethna_Error )
+
+が全部バラバラになった。
 
 ## どうすればよいのか？
 
-Ethna_DB::connectのコメントとEthna_DB_ADOdb::connectのコメントを直す。
-true or Ethna_Errorとなるようにする。
+### 仕様を決める。
+
+ 0:正常 Ethna_Error:エラー
+とする。
+
+### 実装直す。
+
+上記仕様になるように実装を直す。
