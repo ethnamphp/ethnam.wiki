@@ -5,7 +5,7 @@ TODO (2.6.0 stable)
 
 * Documentation
 * ~~Autoload~~ (Ethnaのソースコード・アプリケーションの形式がAutoloadするのに適していないから今回は断念)
-* ~~i18n command fixes~~
+* [DONE] ~~i18n command fixes~~
 * DB/PDO
 * Cachemanager/Apc
 * Logwriter/Debugtoolbar
