@@ -19,6 +19,16 @@ performまわりの各種メソッドの仕様について整理してみまし�
     * falseで処理終了
     * nullでデフォルトビュー(アクション名と同名のビュー)に遷移
 
+## 理由
+
+http://www.ethna.jp/ethna-document-dev_guide-app-static.html
+
+例えば静的ページを作るときは上記のようにしますが、
+
+return 'login'という部分がDRYではありません。
+return nullと書けるべき、というかperformを省略できるべきだと思います。
+
+その方が、「アクションクラスは何もしない」ということが明確に表現できるのではないでしょうか。
 
 ## 現行仕様の調査結果(Ethna2.5)
 ###  Ethna_ActionClass
