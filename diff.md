@@ -133,3 +133,25 @@ class/Plugin/Filter.php                        |   6 +-
  class/ViewClass.php                            |  79 +--
  83 files changed, 3984 insertions(+), 2151 deletions(-)
 ```
+
+## 差分の小さい順に並べてみた
+```
+2 class/Plugin/Smarty/function.message.php
+2 class/Plugin/Smarty/modifier.form_value.php
+4 class/Plugin/Validator/Mbstrmin.php
+4 class/Plugin/Validator/Strmax.php
+4 class/Plugin/Validator/Strmaxcompat.php
+4 class/Plugin/Validator/Strmin.php
+4 class/UnitTestManager.php
+5 class/Error.php
+5 class/Plugin/Handle/AddAppManager.php
+5 class/Plugin/Logwriter/Default.php
+6 class/Plugin/Filter.php
+6 class/Plugin/Urlhandler.php
+6 class/Plugin/Validator/Strmincompat.php
+7 class/Plugin/Handle/AddAppObject.php
+10 class/Controller.php
+10 class/Plugin/Handle/AddAction.php
+10 class/Renderer.php
+11 class/Plugin/Generator/AppObject.php
+```
