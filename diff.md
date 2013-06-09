@@ -1,3 +1,4 @@
+2013/6/9時点の差分
 git diff --stat  cheese develop 
 ```
  bin/ethna_run_test.sh                          |   0
