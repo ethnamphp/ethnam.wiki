@@ -29,4 +29,9 @@ git checkout cheese
 git cherry-pick deadbeaf
 ```
 
+```
+# cat-file -pする場合
+git checkout cheese
+git cat-file -p develop:dir/file.php > dir/file.php
+```
 
