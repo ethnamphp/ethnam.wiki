@@ -1,4 +1,43 @@
-2013/6/9時点の差分
+## 2013/6/12時点の差分
+```
+% ./compare
+ class/ActionForm.php                           | 811 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++---------------------------------------------------------------
+ class/ClassFactory.php                         | 101 ++++++++++++--------
+ class/I18N.php                                 | 331 +++++++++++++++++++++++++++++++++++++++++++++++++++------------
+ class/Logger.php                               |  46 ++++-----
+ class/Plugin.php                               | 270 ++++++++++++++++++++++++++--------------------------
+ class/Plugin/Abstract.php                      | 167 +++++++++++++++++++++++++++++---
+ class/Plugin/Cachemanager.php                  | 136 +++++++++++++-------------
+ class/Plugin/Cachemanager/Localfile.php        |  45 +++++----
+ class/Plugin/Cachemanager/Memcache.php         | 111 +++++++++++-----------
+ class/Plugin/Csrf.php                          |  78 ++++++---------
+ class/Plugin/Csrf/Session.php                  |  53 +++--------
+ class/Plugin/Generator.php                     |  16 +---
+ class/Plugin/Logwriter.php                     |  42 ++++----
+ class/Plugin/Smarty/SmartyPlugin.php           | 310 -----------------------------------------------------------
+ class/Plugin/Smarty/block.form.php             |  98 +++++++++++++++++++
+ class/Plugin/Smarty/function.form_input.php    |  76 +++++++++++++++
+ class/Plugin/Smarty/modifier.checkbox.php      |  24 +++++
+ class/Plugin/Smarty/modifier.truncate_i18n.php |  32 +++++++
+ class/Plugin/Smarty/modifier.unique.php        |  49 ++++++++++
+ class/Plugin/Smarty/modifier.wordwrap_i18n.php |  54 +++++++++++
+ class/Plugin/Validator.php                     |  73 +++++---------
+ class/Plugin/Validator/Custom.php              |  21 ++--
+ class/Plugin/Validator/File.php                |  58 ++++++------
+ class/Plugin/Validator/Max.php                 |  64 +++++++++----
+ class/Plugin/Validator/Mbregexp.php            |  23 ++---
+ class/Plugin/Validator/Mbstrmax.php            |  26 +++--
+ class/Plugin/Validator/Min.php                 |  64 ++++++++-----
+ class/Plugin/Validator/Regexp.php              |  21 ++--
+ class/Plugin/Validator/Required.php            |  56 +++++------
+ class/Plugin/Validator/Type.php                |  26 ++---
+ class/Session.php                              | 118 +++++++++++++++--------
+ class/Util.php                                 |  13 ++-
+ class/ViewClass.php                            |  66 ++++++-------
+ 33 files changed, 2017 insertions(+), 1462 deletions(-)
+```
+
+## 2013/6/9時点の差分
 
 git diff --stat  cheese develop 
 ```
