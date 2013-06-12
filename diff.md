@@ -1,3 +1,35 @@
+## 2013/6/13時点の差分
+```
+% ./compare
+ class/ActionForm.php                           | 395 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++------------------------------------------------
+ class/ClassFactory.php                         | 101 +++++++++++++++++++++++++---------------
+ class/Logger.php                               |  46 +++++++++---------
+ class/Plugin.php                               | 270 ++++++++++++++++++++++++++++++++++++++++++++++++++++++----------------------------------------------------
+ class/Plugin/Abstract.php                      | 167 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++------
+ class/Plugin/Cachemanager.php                  | 136 +++++++++++++++++++++++++++---------------------------
+ class/Plugin/Cachemanager/Localfile.php        |  45 ++++++++++--------
+ class/Plugin/Cachemanager/Memcache.php         | 111 ++++++++++++++++++++++----------------------
+ class/Plugin/Csrf.php                          |  78 +++++++++++--------------------
+ class/Plugin/Csrf/Session.php                  |  53 ++++++---------------
+ class/Plugin/Generator.php                     |  16 +------
+ class/Plugin/Logwriter.php                     |  42 +++++++++--------
+ class/Plugin/Smarty/SmartyPlugin.php           | 310 -------------------------------------------------------------------------------------------------------------------------
+ class/Plugin/Smarty/block.form.php             |  98 +++++++++++++++++++++++++++++++++++++++
+ class/Plugin/Smarty/function.form_input.php    |  76 ++++++++++++++++++++++++++++++
+ class/Plugin/Smarty/modifier.checkbox.php      |  24 ++++++++++
+ class/Plugin/Smarty/modifier.truncate_i18n.php |  32 +++++++++++++
+ class/Plugin/Smarty/modifier.unique.php        |  49 ++++++++++++++++++++
+ class/Plugin/Smarty/modifier.wordwrap_i18n.php |  54 ++++++++++++++++++++++
+ class/Plugin/Validator.php                     |  39 +++-------------
+ class/Plugin/Validator/Max.php                 |  38 +++++++++++----
+ class/Plugin/Validator/Mbregexp.php            |   4 +-
+ class/Plugin/Validator/Min.php                 |  37 +++++++++++----
+ class/Session.php                              | 118 +++++++++++++++++++++++++++++++----------------
+ class/Util.php                                 |  13 ++++--
+ class/ViewClass.php                            |  66 ++++++++++++--------------
+ 26 files changed, 1383 insertions(+), 1035 deletions(-)
+```
+
 ## 2013/6/12時点の差分
 ```
 % ./compare
