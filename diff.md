@@ -26,6 +26,8 @@ git checkout cheese
 git cat-file -p develop:dir/file.php > dir/file.php
 ```
 
+[[diff-history]]
+
 ## 2013/6/13時点の差分
 ```
 % ./compare
