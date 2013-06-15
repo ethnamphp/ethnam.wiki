@@ -1,6 +1,22 @@
 ## 2013/6/16時点の差分
 ```
  class/ActionForm.php                        | 265 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++----------------------------------
+ class/Plugin.php                            | 154 +++++++++++++++++++++++++++++++++++++++++++++++++++-----------------------------------------
+ class/Plugin/Smarty/block.form.php          |  47 +++++++++++++++++++++-------
+ class/Plugin/Smarty/function.form_input.php |  22 +++++++++++---
+ class/Plugin/Smarty/modifier.checkbox.php   |  11 ++++---
+ class/Plugin/Smarty/modifier.unique.php     |   4 +--
+ class/Plugin/Validator/Max.php              |  38 ++++++++++++++++++-----
+ class/Plugin/Validator/Mbregexp.php         |   4 ++-
+ class/Plugin/Validator/Min.php              |  37 +++++++++++++++++-----
+ class/Util.php                              |  13 ++++++--
+ class/ViewClass.php                         |   5 +--
+ 11 files changed, 429 insertions(+), 171 deletions(-)
+```
+
+
+```
+ class/ActionForm.php                        | 265 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++----------------------------------
  class/ClassFactory.php                      |   3 +-
  class/Plugin.php                            | 156 ++++++++++++++++++++++++++++++++++++++++++++++++++++-----------------------------------------
  class/Plugin/Smarty/block.form.php          |  47 +++++++++++++++++++++-------
