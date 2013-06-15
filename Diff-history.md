@@ -2,6 +2,23 @@
 ```
  class/ActionForm.php                        | 265 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++----------------------------------
  class/ClassFactory.php                      |   3 +-
+ class/Plugin.php                            | 220 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++----------------------------------------------------------------
+ class/Plugin/Logwriter.php                  |  42 ++++++++++++++-----------
+ class/Plugin/Smarty/block.form.php          |  47 +++++++++++++++++++++-------
+ class/Plugin/Smarty/function.form_input.php |  22 +++++++++++---
+ class/Plugin/Smarty/modifier.checkbox.php   |  11 ++++---
+ class/Plugin/Smarty/modifier.unique.php     |   4 +--
+ class/Plugin/Validator/Max.php              |  38 ++++++++++++++++++-----
+ class/Plugin/Validator/Mbregexp.php         |   4 ++-
+ class/Plugin/Validator/Min.php              |  37 +++++++++++++++++-----
+ class/Util.php                              |  13 ++++++--
+ class/ViewClass.php                         |   5 +--
+ 13 files changed, 482 insertions(+), 229 deletions(-)
+```
+
+```
+ class/ActionForm.php                        | 265 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++----------------------------------
+ class/ClassFactory.php                      |   3 +-
  class/Plugin.php                            | 222 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-----------------------------------------------------------------
  class/Plugin/Cachemanager/Memcache.php      | 111 +++++++++++++++++++++++++++++++++---------------------------------
  class/Plugin/Csrf.php                       |  78 +++++++++++++++++------------------------------
