@@ -1,4 +1,11 @@
 ## `junction_pass_test`ブランチでのテスト結果
+
+```
+ Ethna_Plugin_Handle_PearLocal_Test
+  |--- test_cmd_optionsh: /usr/local/bin/pear: not found
+sh: /usr/local/bin/pear: not found
+```
+
 ```
 Ethna All tests
 
